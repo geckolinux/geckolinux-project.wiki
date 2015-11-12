@@ -1,4 +1,4 @@
-Welcome to the geckolinux-project wiki!
+# Welcome to the geckolinux-project wiki!
 
 ## Version numbering
 - Here is an example version number: **42.1.11121**
