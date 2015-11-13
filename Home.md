@@ -8,5 +8,14 @@
   - The last digit will normally be **.1**, unless I have to publish multiple revisions on the same day.
 
 ## GeckoLinux Live Media Usernames and Passwords
+
 - **username:** linux **password:**linux
 - **username:** root **password:**linux
+
+## How to Fix the Login Screen Resolution:
+
+- Ctrl+Alt+Backspace two times will fix it.
+
+## How to Install GeckoLinux:
+
+- Search for “install” in the start menu.
