@@ -9,8 +9,8 @@
 
 ## GeckoLinux Live Media Usernames and Passwords
 
-- **username:** linux **password:**linux
-- **username:** root **password:**linux
+- linux / linux
+- root / linux
 
 ## How to Fix the Login Screen Resolution:
 
