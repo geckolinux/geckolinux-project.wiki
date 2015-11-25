@@ -2,9 +2,9 @@
 
 ## Version numbering
 
-- Here is an example version number: **42115.1112.0**
-  - The **42115** indicates the major openSUSE version on which this GeckoLinux spin is based, in this case version **42.1**, plus the year this spin was released, 20<strong>15</strong>
-  - The **.1112** part indicates that it was created on 2015-<strong>11-12</strong>
+- Here is an example version number: **421.151112.0**
+  - The **421** indicates the major openSUSE version on which this GeckoLinux spin is based, in this case version **42.1**, 
+  - The **.151112** part indicates that it was created on the year 2015 on the 12th day of November.
   - The last digit will normally be **.0**, unless I have to publish multiple revisions on the same day.
 
 ## GeckoLinux Live Media Usernames and Passwords
