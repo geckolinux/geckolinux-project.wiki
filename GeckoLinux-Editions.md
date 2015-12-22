@@ -5,7 +5,7 @@ This is the first and most tested edition of GeckoLinux. It is the edition that 
 
 ## GeckoLinux XFCE
 
-Another very polished and versatile variation of GeckoLinux is the XFCE edition. The XFCE desktop environment is an official part of openSUSE Leap, and as such it has passed through rigorous quality controls. The XFCE desktop is fast and lightweight on both old and new hardware. It is highly configurable, albeit lacking in flashy features. A notable feature in XFCE is the searchable Whisker menu, which should make Windows 7 users feel right at home.
+Another very polished and versatile variation of GeckoLinux is the XFCE edition. The XFCE desktop environment is an official part of openSUSE Leap, and as such it has passed through rigorous quality controls. The XFCE desktop is fast and lightweight on both old and new hardware. It is highly configurable, albeit lacking in flashy features. A notable feature in XFCE is the searchable Whisker menu, which should make Windows 7 users feel right at home. A disadvantage of XFCE is the lack of an integrated screen-blanking and screen-locking program. Third party applications such as light-locker are used in GeckoLinux to offset this deficiency.
 
 
 ## GeckoLinux Plasma 5
@@ -15,4 +15,19 @@ The Plasma 5 edition of GeckoLinux harks back to openSUSE's roots in KDE support
 
 ## GeckoLinux Gnome
 
-The Gnome Shell environment is a highly polarizing desktop that generally provokes either strong negative or strong positive reactions in users. It is not recommended for most new Linux users. However, some Apple users and others with a strong preference for clean, slick interfaces may find it attractive. The Gnome Shell environment is fast and polished, albeit extremely limited in customization options. The Gnome Tweak tool has been provided out of the box to allow for configuration of certain options.
+The Gnome Shell environment is a highly polarizing desktop that generally provokes either strong negative or strong positive reactions in users. It is not recommended for most new Linux users. However, some Apple users and others with a strong preference for clean, slick interfaces may find it attractive. The Gnome Shell environment is fast and polished, albeit extremely limited in customization options. The Gnome Tweak tool has been provided out of the box to allow for configuration of certain options. Selective use of [extensions](https://extensions.gnome.org/) can significantly improve the Gnome desktop experience, but none have been included by default.
+
+
+## GeckoLinux Mate
+
+The Mate desktop is a continuation of the now defunct Gnome 2 codebase. It features a clean, fast, traditional desktop paradigm with generally excellent interface design. Mate is also very configurable without offering overwhelming choices. Disadvantages include the user panel that sometimes gets jumbled after screen resolution changes, and the lack of a search feature in the application menu.
+
+
+## GeckoLinux Budgie
+
+The Budgie desktop was created for the Solus Linux project, but it was also designed with portability in mind. It uses some Gnome libraries, but is still a completely independent project. Is does not have many flashy features, but it does sport a searchable application menu and a clean design. The Budgie desktop is currently in the process of a major rewrite, and it will be updated to that version in GeckoLinux as soon as it becomes available for openSUSE. In its current state, Budgie would probably not be a good option for a new Linux user.
+
+
+## GeckoLinux LXQt
+
+The LXQt desktop environment is a lightweight project based on the Qt framework. The GeckoLinux configuration includes Qt and GTK applications that offer the best functionality. There are no KDE applications included, since this would add a lot of additional dependencies. The design of LXQt is traditional, simple, and very fast, while at the same time offering fairly good customizability. A negative aspect of LXQt is that its session type is not recognized by the XDG utilities, resulting in programs that need root privileges opening an ugly X terminal for authentication instead of an aesthetic root password field popup. In its current state, LXQt would probably not be a good option for a new Linux user.
