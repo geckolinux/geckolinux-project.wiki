@@ -1,0 +1,3 @@
+# GeckoLinux Editions
+
+## Version numbering
