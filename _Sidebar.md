@@ -1,3 +1,0 @@
-- [[General Information]]
-- [[Releases]]
- - [[2015.01.01]]
