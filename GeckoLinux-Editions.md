@@ -25,7 +25,7 @@ The Mate desktop is a continuation of the now defunct Gnome 2 codebase. It featu
 
 ## GeckoLinux Budgie
 
-The Budgie desktop was created for the Solus Linux project, but it was also designed with portability in mind. It uses some Gnome libraries, but is still a completely independent project. Is does not have many flashy features, but it does sport a searchable application menu and a clean design. The Budgie desktop is currently in the process of a major rewrite, and it will be updated to that version in GeckoLinux as soon as it becomes available for openSUSE. In its current state, Budgie would probably not be a good option for a new Linux user.
+The Budgie desktop was created for the Solus Linux project, but it was also designed with portability in mind. It uses some Gnome libraries, but is still a completely independent project. Is does not have many flashy features, but it does sport a searchable application menu and a clean design. The Budgie desktop is now updated to the newest version 10 release. This new rewrite features clean and functional code. It is still missing a few features, such as supend/hibernate menu buttons.
 
 
 ## GeckoLinux LXQt
