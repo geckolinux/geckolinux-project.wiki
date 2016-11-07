@@ -1,5 +1,14 @@
 # Welcome to the GeckoLinux project wiki!
 
+## How to create a bootable GeckoLinux USB key
+
+### In Windows:
+http://www.osforensics.com/tools/write-usb-images.html
+
+### In Linux:
+https://en.opensuse.org/SDB:Live_USB_stick#Using_SUSE_Studio_Image_Writer
+
+
 ## GeckoLinux Live Media Usernames and Passwords
 
 - linux / linux
