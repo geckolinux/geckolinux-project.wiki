@@ -4,6 +4,7 @@
 
 ### In Windows:
 http://www.osforensics.com/tools/write-usb-images.html
+***Please note:*** Rufus is know to NOT work with GeckoLinux images.
 
 ### In Linux:
 https://en.opensuse.org/SDB:Live_USB_stick#Using_SUSE_Studio_Image_Writer
