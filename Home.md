@@ -27,6 +27,11 @@ https://en.opensuse.org/SDB:Live_USB_stick#Using_SUSE_Studio_Image_Writer
 - Run the "Language Installer" icon on the desktop or in the applications menu, --or-- run `language-installer.sh` from a terminal.
 
 
+## How to Update GeckoLinux
+
+![YaST Add/Remove Software](https://cloud.githubusercontent.com/assets/2692138/21301922/c0bbd1f2-c57f-11e6-805c-a91425024f19.png)
+
+
 ## Version numbering
 
 - Here is an example version number: **421.151112.0**
