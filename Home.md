@@ -13,8 +13,8 @@ https://en.opensuse.org/SDB:Live_USB_stick#Using_SUSE_Studio_Image_Writer
 
 ## GeckoLinux Live Media Usernames and Passwords
 
-- linux / linux
-- root / linux
+- **username:** linux / **password:** linux
+- **username:** root / **password:** linux
 
 
 ## How to Install GeckoLinux:
