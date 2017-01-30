@@ -7,7 +7,7 @@
 - http://wiki.rosalab.com/en/index.php/ROSA_ImageWriter
 - http://www.osforensics.com/tools/write-usb-images.html
 
-> ***Important note:*** **The "Rufus" tool for Windows is known to NOT work with GeckoLinux images.**
+> ***Important note:*** **The "Rufus" tool for Windows is NOT recommended due to many reports of failure.**
 
 ### In Linux:
 
