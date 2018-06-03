@@ -33,10 +33,17 @@
 
 ## How to Update GeckoLinux
 
+### Updates within the same major openSUSE version:
 ![YaST Add/Remove Software](https://cloud.githubusercontent.com/assets/2692138/21301922/c0bbd1f2-c57f-11e6-805c-a91425024f19.png)
 
+### Updating to a major new openSUSE release:
+1. Open the YaST ***Software Repositories*** tool.
+2. For each enabled repository, click ***Edit*** and change the version number in ***Repository Name*** and ***URL of the Repository***.
+     - Note: Please change the main openSUSE Leap OSS repository to: `https://download.opensuse.org/distribution/leap/15.0/repo/oss/`
+3. Open a terminal, and run: `sudo zypper dup`
 
-## Version numbering
+
+## Version Numbering
 
 - Here is an example version number: **421.151112.0**
   - The **421** indicates the major openSUSE version on which this GeckoLinux spin is based, in this case version **42.1**, 
