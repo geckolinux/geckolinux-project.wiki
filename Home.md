@@ -47,8 +47,7 @@
 ![YaST Add/Remove Software](https://cloud.githubusercontent.com/assets/2692138/21301922/c0bbd1f2-c57f-11e6-805c-a91425024f19.png)
 
 ### Updating to a major new openSUSE release:
-1. Open the YaST ***Software Repositories*** tool.
-2. For each enabled repository, click ***Edit*** and change the version number in ***Repository Name*** and ***URL of the Repository***.
+1. Open the YaST ***Software Repositories*** tool, and for each enabled repository click ***Edit*** and change the version number in ***Repository Name*** and ***URL of the Repository***.
 ![](https://user-images.githubusercontent.com/2692138/40886436-75fca40e-66fd-11e8-96a0-26642acd2923.png)
      - Note: Please change the main openSUSE Leap OSS repository to: `https://download.opensuse.org/distribution/leap/15.0/repo/oss/`
 3. Open a terminal, and run: `sudo zypper dup`
