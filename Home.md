@@ -35,7 +35,7 @@
 ![](https://user-images.githubusercontent.com/2692138/40886525-2cb9ed72-66ff-11e8-96cb-1d5752e65984.png)
 3. In systems with:
      - Cinnamon, Mate, XFCE, LXQt, or Budgie desktop:
-          1. select your language at the login manager screen, and log in to your desktop.
+          1. Select your language at the login manager screen, and log in to your desktop.
           1. If the language does not change, please reboot the system and log in again.
      - Gnome or Plasma desktop:
           1. Change the language of your user account in the desktop environment's settings
