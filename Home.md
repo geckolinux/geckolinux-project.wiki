@@ -40,6 +40,7 @@
 1. Open the YaST ***Software Repositories*** tool.
 2. For each enabled repository, click ***Edit*** and change the version number in ***Repository Name*** and ***URL of the Repository***.
      - Note: Please change the main openSUSE Leap OSS repository to: `https://download.opensuse.org/distribution/leap/15.0/repo/oss/`
+![](https://user-images.githubusercontent.com/2692138/40886436-75fca40e-66fd-11e8-96a0-26642acd2923.png)
 3. Open a terminal, and run: `sudo zypper dup`
 
 
