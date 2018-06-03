@@ -29,11 +29,11 @@
 ## How to Install non-English Languages
 
 1. Run the "Language Installer" icon on the desktop or in the applications menu, --or-- run `language-installer.sh` from a terminal.
-1. Open the YaST ***Software*** manager, and open the ***Languages*** tab to install spellcheck, grammar, and miscellaneous other language packages for your language:
+2. Open the YaST ***Software*** manager, and open the ***Languages*** tab to install spellcheck, grammar, and miscellaneous other language packages for your language:
 ![](https://user-images.githubusercontent.com/2692138/40886524-27f30918-66ff-11e8-9db9-0dc777191b77.png)
 - Open the YaST ***Language*** tool, and change the ***Primary Language*** of the system, if desired:
 ![](https://user-images.githubusercontent.com/2692138/40886525-2cb9ed72-66ff-11e8-96cb-1d5752e65984.png)
-1. In systems with:
+3. In systems with:
      - Cinnamon, Mate, XFCE, LXQt, or Budgie desktop:
           1. select your language at the login manager screen, and log in to your desktop.
           1. If the language does not change, please reboot the system and log in again.
