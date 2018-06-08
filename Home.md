@@ -17,13 +17,13 @@
 
 ## GeckoLinux Live Media Usernames and Passwords
 
-- **username:** linux / **password:** linux
-- **username:** root / **password:** linux
+- **username:** linux / **password:** *[none]*
+- **username:** root / **password:** *[none]*
 
 
 ## How to Install GeckoLinux:
 
-- Search for “install” in the start menu or on the desktop.
+- Search for “Calamares installer” in the start menu or on the desktop.
 
 
 ## How to Install non-English Languages
@@ -55,7 +55,11 @@
 
 ## Version Numbering
 
-- Here is an example version number: **421.151112.0**
-  - The **421** indicates the major openSUSE version on which this GeckoLinux spin is based, in this case version **42.1**, 
-  - The **.151112** part indicates that it was created on the year 2015 on the 12th day of November.
+- Here is an example of a *STATIC* version number: **150.180607.0**
+  - The **150** indicates the major openSUSE version on which this GeckoLinux spin is based, in this case version **15.0** 
+  - The **.180607** part indicates that it was created on the year 2018 on the 7th day of June.
+  - The last digit will normally be **.0**, unless I have to publish multiple revisions on the same day.
+- Here is an example of a *ROLLING* version number: **999.180607.0**
+  - The **999** indicates that this GeckoLinux spin is based on openSUSE Tumbleweed. 
+  - The **.180607** part indicates that it was created on the year 2018 on the 7th day of June.
   - The last digit will normally be **.0**, unless I have to publish multiple revisions on the same day.
