@@ -23,7 +23,13 @@
 
 ## How to Install GeckoLinux:
 
-- Search for “Calamares installer” in the start menu or on the desktop.
+- Normal GeckoLinux editions:
+     - Search for “Calamares installer” in the start menu or on the desktop.
+- "BareBones" edition:
+     1. Log in with the username `linux` and no password
+     1. Right-click anywhere on the Openbox desktop and open a terminal
+          1. `#>` `su root`
+          1. `#>` `calamares`
 
 
 ## How to Install non-English Languages
