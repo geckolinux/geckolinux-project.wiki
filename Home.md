@@ -20,7 +20,7 @@
 
 ## GeckoLinux Live Media Usernames and Passwords
 
-- **username:** linux / **password:** *[none]*
+- **username:** linux &nbsp; **password:** *[none]*
 - **username:** root / **password:** *[none]*
 
 
