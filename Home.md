@@ -4,6 +4,7 @@
 
 ### In Windows:
 
+- https://etcher.io
 - http://wiki.rosalab.com/en/index.php/ROSA_ImageWriter
 - http://www.osforensics.com/tools/write-usb-images.html
 
@@ -11,6 +12,7 @@
 
 ### In Linux:
 
+- https://etcher.io
 - http://wiki.rosalab.com/en/index.php/ROSA_ImageWriter
 - https://en.opensuse.org/SDB:Live_USB_stick#Using_SUSE_Studio_Image_Writer
 - ***Advanced users only:*** `sudo dd if=GeckoLinux_xxxxxxxxxxxxxxxxx.iso of=/dev/sdX` 
