@@ -21,7 +21,7 @@
 ## GeckoLinux Live Media Usernames and Passwords
 
 - **username:** `linux` &nbsp;&nbsp; **password:** *[none]*
-- **username:** `root` &nbsp;&nbsp; **password:** *[none]*
+- **username:** `root` &nbsp;&nbsp;&nbsp; **password:** *[none]*
 
 
 ## How to Install GeckoLinux:
