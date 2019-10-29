@@ -52,6 +52,10 @@
 
 ## How to Update GeckoLinux
 
+### Updating GeckoLinux *Rolling*:
+
+Open a terminal, and run: `sudo zypper dup`
+
 ### Updates within the same major openSUSE version:
 ![YaST Add/Remove Software](https://cloud.githubusercontent.com/assets/2692138/21301922/c0bbd1f2-c57f-11e6-805c-a91425024f19.png)
 
