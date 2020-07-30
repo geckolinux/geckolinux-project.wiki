@@ -30,7 +30,7 @@ The LXQt desktop environment is a lightweight project based on the Qt framework.
 
 ## GeckoLinux "BareBones"
 
-GeckoLinux "BareBones" is *NOT* intended for the normal end-user. It contains a very minimally configured Openbox desktop, the Firefox web browser, the YaST configuration tools, and not much else that is visible to the user. All of the "hard" stuff is already configured under the surface for normal desktop functionality, so an experienced user can simply install his/her desktop environment of choice and any other desired applications for a customized experience.
+GeckoLinux "BareBones" is *NOT* intended for the normal end-user. It contains an uncustomized IceWM desktop, the Firefox web browser, the YaST configuration tools, and not much else that is visible to the user. All of the "hard" stuff is already configured under the surface for normal desktop functionality, so an experienced user can simply install his/her desktop environment of choice and any other desired applications for a customized experience.
 
 
 ## GeckoLinux Budgie
