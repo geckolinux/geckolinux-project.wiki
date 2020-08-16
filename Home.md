@@ -4,9 +4,8 @@
 
 ### In Windows:
 
-- https://etcher.io
-- http://wiki.rosalab.com/en/index.php/ROSA_ImageWriter
-- http://www.osforensics.com/tools/write-usb-images.html
+1. https://etcher.io
+2. http://wiki.rosalab.com/en/index.php/ROSA_ImageWriter
 
 > ***Important note:*** **The "Rufus" and "LinuxLive USB Creator (LiLi)" tools for Windows are NOT recommended due to many reports of failure.**
 
