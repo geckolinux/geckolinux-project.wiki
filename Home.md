@@ -14,6 +14,7 @@
 - https://etcher.io
 - http://wiki.rosalab.com/en/index.php/ROSA_ImageWriter
 - https://en.opensuse.org/SDB:Live_USB_stick#Using_SUSE_Studio_Image_Writer
+- https://www.ventoy.net/en/index.html
 - ***Advanced users only:*** `sudo dd if=GeckoLinux_xxxxxxxxxxxxxxxxx.iso of=/dev/sdX` 
 
 
