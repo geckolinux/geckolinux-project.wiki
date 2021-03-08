@@ -28,11 +28,11 @@ The Mate desktop is a continuation of the now defunct Gnome 2 codebase. It featu
 The LXQt desktop environment is a lightweight project based on the Qt framework. The GeckoLinux configuration includes Qt and GTK applications that offer the best functionality. There are no KDE applications included, since this would add a lot of additional dependencies. The design of LXQt is traditional, simple, and very fast, while at the same time offering fairly good customizability. A negative aspect of LXQt is that its session type is not recognized by the XDG utilities, resulting in programs that need root privileges opening an ugly X terminal for authentication instead of an aesthetic root password field popup. In its current state, LXQt would probably not be a good option for a new Linux user.
 
 
+## GeckoLinux Budgie
+
+The Budgie desktop was created for the Solus Linux project, but it was also designed with portability in mind. It uses some Gnome libraries, but is still a completely independent project. Is does not have many flashy features, but it does sport a searchable application menu and a clean design.
+
+
 ## GeckoLinux "BareBones"
 
 GeckoLinux "BareBones" is *NOT* intended for the normal end-user. It contains an uncustomized IceWM desktop, the Firefox web browser, the YaST configuration tools, and not much else that is visible to the user. All of the "hard" stuff is already configured under the surface for normal desktop functionality, so an experienced user can simply install his/her desktop environment of choice and any other desired applications for a customized experience.
-
-
-## GeckoLinux Budgie
-
-The Budgie desktop was created for the Solus Linux project, but it was also designed with portability in mind. It uses some Gnome libraries, but is still a completely independent project. Is does not have many flashy features, but it does sport a searchable application menu and a clean design. The Budgie desktop is now updated to the newest version 10 release. This new rewrite features clean and functional code. It is still missing a few features, such as supend/hibernate menu buttons. ***The GeckoLinux Budgie editions are currently on hiatus because Budgie is not being properly maintained for openSUSE.***
