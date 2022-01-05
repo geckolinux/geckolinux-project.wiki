@@ -23,7 +23,7 @@
 
 After booting into the desired snapshot from the GRUB bootloader, run the following command in a terminal:
 
-`sudo zypper --ambit classic rollback`
+`sudo snapper --ambit classic rollback`
 
 And then reboot the system with the default GeckoLinux bootloader entry.
 
