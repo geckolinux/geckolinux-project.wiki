@@ -19,7 +19,7 @@
 - ***Advanced users only:*** `sudo dd if=GeckoLinux_xxxxxxxxxxxxxxxxx.iso of=/dev/sdX` 
 
 
-## How to rollback to a snapshot?
+## How to rollback to a snapshot
 
 After booting into the desired snapshot from the GRUB bootloader, run the following command in a terminal:
 `sudo zypper --ambit classic rollback`
