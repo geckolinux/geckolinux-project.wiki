@@ -19,7 +19,12 @@
 - ***Advanced users only:*** `sudo dd if=GeckoLinux_xxxxxxxxxxxxxxxxx.iso of=/dev/sdX` 
 
 
+## How to rollback to a snapshot?
 
+After booting into the desired snapshot from the GRUB bootloader, run the following command in a terminal:
+`sudo zypper --ambit classic rollback`
+And then reboot the system with the default GeckoLinux bootloader entry.
+After the first rollback operation, subsequent rollbacks will no longer require the `--ambit classic` flag.
 
 
 ## How to Install non-English Languages
