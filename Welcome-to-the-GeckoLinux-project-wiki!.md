@@ -1,5 +1,3 @@
-# Welcome to the GeckoLinux project wiki!
-
 ## How to create a bootable GeckoLinux USB key
 
 ### In Windows:
