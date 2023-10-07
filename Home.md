@@ -49,7 +49,7 @@ After the first rollback operation, subsequent rollbacks will no longer require 
 
 ## How to Update GeckoLinux
 
-### Updating GeckoLinux *Rolling*:
+### Updating GeckoLinux *Rolling*
 
 Open a terminal, and run: `sudo zypper dup`
 
